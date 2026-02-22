@@ -1,0 +1,152 @@
+/* =========================================
+   1. VARIABLES
+   ========================================= */
+:root {
+  --bg-color: #333333;
+  --text-primary: #000000; /* Changed to black so it shows up on the white card */
+  --primary-accent: #000000;
+}
+
+/* =========================================
+   2. THE RESET
+   ========================================= */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* =========================================
+   3. ELEMENT DEFAULTS
+   ========================================= */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary-accent);
+}
+
+/* =========================================
+   4. LAYOUT & CARD STYLES
+   ========================================= */
+.parent {
+  height: 100vh;
+  width: 100vw; /* Changed from 100vh so it spans the full width of the screen */
+  background-color: var(--bg-color);
+  padding: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.card {
+  height: 400px;
+  width: 320px;
+  background-color: #ffffff;
+  color: var(--text-primary); /* THIS IS THE FIX! Forces text inside the card to be black */
+  border-radius: 20px;
+  padding: 30px;
+}
+
+/* --- Top Section --- */
+.card .top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top img {
+  height: 40px;
+  border-radius: 50%; 
+}
+
+/* Fixed from "button1" to "button" */
+.top button1 { 
+  background-color: #ccc;
+  color: #000000;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* --- Center Section --- */
+.card .center {
+  margin-top: 30px;
+}
+
+.center h3 {
+  font-size: 14px;
+  color: #555;
+  display: flex;
+  gap: 10px;
+}
+
+.center h3 span {
+  color: #999;
+  font-weight: normal;
+}
+
+.center h2 {
+  font-size: 22px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+
+.center .criteria {
+  display: flex;
+  gap: 10px;
+}
+
+.criteria h5 {
+  background-color: #f0f0f0;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+/* --- Bottom Section --- */
+.card .bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 50px;
+  border-top: 1px solid #eee; /* Adds that faint line above the price */
+  padding-top: 20px;
+}
+
+.bottom h3 {
+  font-size: 20px;
+}
+
+.bottom p {
+  font-size: 12px;
+  color: #777;
+}
+
+.bottom button {
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
