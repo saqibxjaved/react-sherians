@@ -1,0 +1,42 @@
+/* =========================================
+   1. VARIABLES
+   ========================================= */
+:root {
+  --bg-color: #1a1a1a;
+  --text-primary: #ffffff;
+  --primary-accent: #007bff;
+}
+
+/* =========================================
+   2. THE RESET
+   ========================================= */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* =========================================
+   3. ELEMENT DEFAULTS
+   ========================================= */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary-accent);
+}

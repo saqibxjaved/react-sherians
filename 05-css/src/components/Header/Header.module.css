@@ -1,0 +1,20 @@
+.header{
+    background-color: chocolate;
+    color: rgb(30, 219, 159);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.btn{
+    background-color: rgb(214, 228, 11);
+    color: rgb(255, 0, 0);
+    height: auto;
+    width: fit-content;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 20px 10px;
+}
